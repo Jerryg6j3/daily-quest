@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Daily Quest</string>
+    <string name="add_short_todo">新增短期任務</string>
+    <string name="add_long_goal">新增長期目標</string>
+    <string name="short_todos_title">短期任務</string>
+    <string name="long_goals_title">長期目標</string>
+    <string name="add">新增</string>
+    <string name="cancel">取消</string>
+    <string name="done">完成</string>
+    <string name="task_title_hint">任務名稱</string>
+    <string name="goal_title_hint">目標名稱</string>
+    <string name="start_date_hint">開始日期 (YYYY-MM-DD)</string>
+    <string name="target_date_hint">目標日期 (YYYY-MM-DD)</string>
+    <string name="progress_note_hint">今天做了什麼...</string>
+    <string name="no_tasks">尚無任務，點擊下方按鈕新增</string>
+    <string name="widget_title">Daily Quest</string>
+    <string name="no_todos">沒有任務</string>
+</resources>
